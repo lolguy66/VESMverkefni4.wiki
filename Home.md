@@ -21,3 +21,7 @@ III.
 a. það þýðir að þetta sé þræll nr.8
 
 b. það þýðir að hann sé meistarinn
+
+
+### 4.
+er ekki með snúruna sem tengir arduino við tölvu og er á tölvu með engu IDE útaf storminum, geri þetta á morgun
